@@ -2,15 +2,17 @@
 
 An immersive journal system for nature session enthusiasts, featuring AI-powered emotion analysis and mental state insights.
 
+**Live Backend**: [https://arvyax-assignment-1mma.onrender.com/](https://arvyax-assignment-1mma.onrender.com/)
+
 ## Features
-- Nature-themed premium UI (Forest, Ocean, Mountain themes).
+- Clean, minimal, and professional UI.
 - Real-time LLM Emotion Analysis (Groq / Llama 3).
 - Mental health insights and statistics.
-- Responsive design with Framer Motion animations.
+- Distraction-free experience with high-performance Vanilla CSS.
 - Backend rate limiting and analysis caching.
 
 ## Tech Stack
-- **Frontend**: Next.js, Tailwind CSS, Framer Motion, Lucide React.
+- **Frontend**: Next.js, Tailwind CSS (for layout), Vanilla CSS (for styling).
 - **Backend**: Node.js, Express, MongoDB, Groq AI.
 
 ## Prerequisites

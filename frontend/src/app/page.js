@@ -16,8 +16,13 @@ export default function JournalDashboard() {
   useEffect(() => {
     if (typeof window !== 'undefined') {
       const host = window.location.hostname;
-      const finalHost = host === 'localhost' ? '127.0.0.1' : host;
-      setApiBase(`http://${finalHost}:5005/api/journal`);
+      if (host === 'localhost' || host === '127.0.0.1') {
+        setApiBase(`http://127.0.0.1:5005/api/journal`);
+      } else {
+        // Use environment variable if available, otherwise fallback
+        const envUrl = process.env.NEXT_PUBLIC_API_URL;
+        setApiBase(envUrl || `https://arvyax-assignment-1mma.onrender.com/api/journal`);
+      }
     }
   }, []);
 

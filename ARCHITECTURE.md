@@ -2,7 +2,7 @@
 
 ## System Design
 The system follows a modern decoupled architecture:
-- **Frontend**: Next.js (App Router) for a responsive, nature-themed UI.
+- **Frontend**: Next.js (App Router) for a clean, minimal, and professional UI.
 - **Backend**: Node.js Express server handling API requests and LLM orchestration.
 - **Database**: MongoDB (Mongoose) for flexible journal entry storage.
 - **AI Integration**: Groq Cloud (Llama 3) for exceptionally fast emotion analysis.
@@ -21,7 +21,7 @@ To handle 100k users, we would implement:
 
 ## 2. Reducing LLM Cost
 - **Response Caching**: (Implemented) Store LLM results for identical/similar inputs to avoid redundant calls.
-- **Model Selection**: Use smaller, faster models (like Gemini 1.5 Flash) for simple tasks and reserve "Pro" models for complex analysis.
+- **Model Selection**: Use high-performance models like Llama 3 for fast, cost-effective inference.
 - **Batching**: Allow users to analyze multiple entries at once, reducing the overhead of individual prompts.
 - **Selective Analysis**: Only trigger LLM analysis on user request or once per session rather than every small text update.
 
@@ -37,4 +37,4 @@ To handle 100k users, we would implement:
 - **Encryption in Transit**: Enforce HTTPS/TLS for all communication between frontend, backend, and LLM APIs.
 - **Data Masking**: PII (Personally Identifiable Information) removal before sending text to the LLM.
 - **Access Control**: Implement JWT-based authentication and Role-Based Access Control (RBAC) to ensure users only see their own journal entries.
-- **Environment Security**: Sensitive keys (GEMINI_API_KEY, MONGODB_URI) are managed via environment variables and never committed to version control.
+- **Environment Security**: Sensitive keys (GROQ_API_KEY, MONGODB_URI) are managed via environment variables and never committed to version control.
